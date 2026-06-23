@@ -9,9 +9,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@lucide/vue": "^1.21.0",
     "@tailwindcss/vite": "^4.3.1",
     "@vee-validate/yup": "^4.15.1",
+    "lucide-vue-next": "^0.475.0",
     "tailwindcss": "^4.3.1",
     "vee-validate": "^4.15.1",
     "vue": "^3.5.34",
